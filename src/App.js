@@ -2,7 +2,6 @@ import "./App.css";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
 
 export default function App() {
   const [textsize, settextsize] = useState(25);
@@ -55,7 +54,7 @@ export default function App() {
   return (
     <>
       <h1>무료 온라인 메모장</h1>
-      <h2>무료로 메모할수있는 온라인 메모장 서비스</h2>
+      <h2>회원가입 없이 간단하게 사용하는 메모장</h2>
       <main>
         <div className="bar">
           <button
@@ -76,8 +75,9 @@ export default function App() {
           <button aria-label="ai 요약하기" onClick={summarize}>
             <span>AI요약</span>
           </button>
-          <button aria-label ="인쇄하기" onClick={window.print}><i class="fa-solid fa-print"></i></button>
-   
+          <button aria-label="인쇄하기" onClick={window.print}>
+            <i class="fa-solid fa-print"></i>
+          </button>
         </div>
         <textarea
           id="textarea"
@@ -89,16 +89,29 @@ export default function App() {
       </main>
       <br></br>
       <footer className="box">
-        <h3>무료 온라인 메모장을 다양한 용도로 사용해보세요.</h3>
-        <ul>
-        <li>학교 과제에서 여러 아이디어들을 빠르게 정리할 수 있습니다.</li>
-        <li>회사에서 주어진 업무를 간편하게 처리할 수 있습니다.</li>
-        <li>일상에서 기록해야 될 일들을 간편하게 기록할 수 있습니다.</li>
-        </ul>
-        <h3>지금 즉시 메모를 작성해보세요.</h3>
-        <h4>무료 온라인 메모장(Notepadx.xyz)은 이 기기의 브라우저상에 즉시 저장되므로 되므로 간편하고 빠르게 이용할수있습니다.지금 즉시 이용해보세요!</h4>
-        <a className = "greenlink" href="https://www.flaticon.com/free-icons/notepad" title="notepad icons">Notepad icons created by Freepik - Flaticon</a>
-    </footer>
+        <p>
+          NotepadX는 회원가입 없이 바로 사용할 수 있는 무료 온라인 메모장입니다.
+          작성한 메모를 공유하거나 인쇄 또는 PDF 파일로 저장할 수 있습니다.
+        </p>
+
+        <p>
+          Open source project licensed under the MIT License, except for the
+          Google Gemini API.
+        </p>
+
+        <p>
+          AI 기능은 Google Gemini API 서비스를 사용합니다. AI 기능을 사용할때
+          개인정보나 민감한 정보를 입력하지 마세요.
+        </p>
+
+        <a
+          className="greenlink"
+          href="https://www.flaticon.com/free-icons/notepad"
+          title="notepad icons"
+        >
+          Notepad icons created by Freepik - Flaticon
+        </a>
+      </footer>
     </>
   );
 }
