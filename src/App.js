@@ -97,7 +97,7 @@ export default function App() {
 
 
         <p>
-          AI 기능은 Google Gemini API 서비스를 사용합니다. AI 기능을 사용할때ㅈ
+          AI 기능은 Google Gemini API 서비스를 사용합니다. AI 기능을 사용할때
           개인정보나 민감한 정보를 입력하지 마세요.
         </p>
         
