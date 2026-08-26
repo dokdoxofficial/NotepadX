@@ -59,13 +59,13 @@ export default function App() {
         <div className="bar">
           <button
             aria-label="글자크기 크게하기"
-            onClick={() => settextsize(textsize + 10)}
+            onClick={() => settextsize(textsize + 15)}
           >
             <i class="fa-solid fa-plus"></i>
           </button>
           <button
             aria-label="글자크기 작게하기"
-            onClick={() => settextsize(textsize - 10)}
+            onClick={() => settextsize(textsize - 15)}
           >
             <i class="fa-solid fa-minus"></i>
           </button>
@@ -75,16 +75,13 @@ export default function App() {
           <button aria-label="ai 요약하기" onClick={summarize}>
             <span>AI요약</span>
           </button>
-          <button aria-label="인쇄하기" onClick={window.print}>
-            <i class="fa-solid fa-print"></i>
-          </button>
         </div>
         <textarea
           id="textarea"
           value={data}
           onChange={(e) => setData(e.target.value)}
           style={{ fontSize: textsize + "px" }}
-          placeholder="여기에 아무거나 입력해보세요."
+          placeholder="여기에 메모를 작성해보세요."
           spellCheck="true"
         ></textarea>
       </main>
@@ -92,7 +89,6 @@ export default function App() {
       <footer className="box">
         <p>
           NotepadX는 회원가입 없이 바로 사용할 수 있는 무료 온라인 메모장입니다.
-          작성한 메모를 공유하거나 인쇄 또는 PDF 파일로 저장할 수 있습니다.
         </p>
 
 
